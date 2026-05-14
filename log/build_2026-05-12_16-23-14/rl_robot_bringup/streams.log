@@ -1,0 +1,24 @@
+[0.375s] Invoking command in '/home/c/colcon_ws/build/rl_robot_bringup': PYTHONPATH=/home/c/colcon_ws/build/rl_robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/c/colcon_ws/install/rl_robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/c/colcon_ws/build/rl_robot_bringup/build --no-deps symlink_data
+[0.532s] running develop
+[0.647s] running egg_info
+[0.647s] writing rl_robot_bringup.egg-info/PKG-INFO
+[0.648s] writing dependency_links to rl_robot_bringup.egg-info/dependency_links.txt
+[0.649s] writing entry points to rl_robot_bringup.egg-info/entry_points.txt
+[0.649s] writing requirements to rl_robot_bringup.egg-info/requires.txt
+[0.649s] writing top-level names to rl_robot_bringup.egg-info/top_level.txt
+[0.652s] reading manifest file 'rl_robot_bringup.egg-info/SOURCES.txt'
+[0.653s] writing manifest file 'rl_robot_bringup.egg-info/SOURCES.txt'
+[0.655s] running build_ext
+[0.656s] Creating /home/c/colcon_ws/install/rl_robot_bringup/lib/python3.10/site-packages/rl-robot-bringup.egg-link (link to .)
+[0.656s] Installing action_controller_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.657s] Installing evader_robot_controller script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.657s] Installing reward_publisher_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.657s] Installing rl_agent_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.657s] Installing state_publisher_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.658s] Installing train_independent_ppo script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.658s] Installing train_ppo_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.658s] Installing train_shared_ppo script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.658s] 
+[0.658s] Installed /home/c/colcon_ws/build/rl_robot_bringup
+[0.658s] running symlink_data
+[0.694s] Invoked command in '/home/c/colcon_ws/build/rl_robot_bringup' returned '0': PYTHONPATH=/home/c/colcon_ws/build/rl_robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/c/colcon_ws/install/rl_robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/c/colcon_ws/build/rl_robot_bringup/build --no-deps symlink_data

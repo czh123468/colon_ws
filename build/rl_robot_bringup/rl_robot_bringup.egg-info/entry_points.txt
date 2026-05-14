@@ -1,0 +1,10 @@
+[console_scripts]
+action_controller_node = rl_robot_bringup.action_controller_node:main
+evader_robot_controller = rl_robot_bringup.evader_robot_controller:main
+reward_publisher_node = rl_robot_bringup.reward_publisher_node:main
+rl_agent_node = rl_robot_bringup.rl_agent_node:main
+state_publisher_node = rl_robot_bringup.state_publisher_node:main
+train_independent_ppo = rl_robot_bringup.train_independent_ppo_node:main
+train_ppo_node = rl_robot_bringup.train_ppo_node:main
+train_shared_ppo = rl_robot_bringup.train_shared_ppo_node:main
+

@@ -1,0 +1,41 @@
+[0.563s] Invoking command in '/home/c/colcon_ws/build/rl_robot_bringup': PYTHONPATH=/home/c/colcon_ws/build/rl_robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/c/colcon_ws/install/rl_robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/c/colcon_ws/build/rl_robot_bringup/build --no-deps symlink_data
+[0.731s] running develop
+[0.827s] running egg_info
+[0.827s] creating rl_robot_bringup.egg-info
+[0.827s] writing rl_robot_bringup.egg-info/PKG-INFO
+[0.827s] writing dependency_links to rl_robot_bringup.egg-info/dependency_links.txt
+[0.827s] writing entry points to rl_robot_bringup.egg-info/entry_points.txt
+[0.827s] writing requirements to rl_robot_bringup.egg-info/requires.txt
+[0.827s] writing top-level names to rl_robot_bringup.egg-info/top_level.txt
+[0.828s] writing manifest file 'rl_robot_bringup.egg-info/SOURCES.txt'
+[0.828s] reading manifest file 'rl_robot_bringup.egg-info/SOURCES.txt'
+[0.829s] writing manifest file 'rl_robot_bringup.egg-info/SOURCES.txt'
+[0.830s] running build_ext
+[0.830s] Creating /home/c/colcon_ws/install/rl_robot_bringup/lib/python3.10/site-packages/rl-robot-bringup.egg-link (link to .)
+[0.830s] Installing action_controller_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing evader_robot_controller script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing reward_publisher_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing rl_agent_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing state_publisher_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing train_independent_ppo script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing train_ppo_node script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] Installing train_shared_ppo script to /home/c/colcon_ws/install/rl_robot_bringup/lib/rl_robot_bringup
+[0.831s] 
+[0.831s] Installed /home/c/colcon_ws/build/rl_robot_bringup
+[0.832s] running symlink_data
+[0.832s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/ament_index
+[0.832s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/ament_index/resource_index
+[0.832s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/ament_index/resource_index/packages
+[0.832s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/resource/rl_robot_bringup -> /home/c/colcon_ws/install/rl_robot_bringup/share/ament_index/resource_index/packages
+[0.832s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/package.xml -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup
+[0.832s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/launch
+[0.832s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/launch/sim.launch.py -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/launch
+[0.832s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/urdf
+[0.832s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/urdf/robot.urdf -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/urdf
+[0.832s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/urdf/evader_robot.urdf -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/urdf
+[0.832s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/worlds
+[0.833s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/worlds/empty.world -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/worlds
+[0.833s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/worlds/simple_world.world -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/worlds
+[0.833s] creating /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/config
+[0.833s] symbolically linking /home/c/colcon_ws/build/rl_robot_bringup/config/params.yaml -> /home/c/colcon_ws/install/rl_robot_bringup/share/rl_robot_bringup/config
+[0.848s] Invoked command in '/home/c/colcon_ws/build/rl_robot_bringup' returned '0': PYTHONPATH=/home/c/colcon_ws/build/rl_robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/c/colcon_ws/install/rl_robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/c/colcon_ws/build/rl_robot_bringup/build --no-deps symlink_data
